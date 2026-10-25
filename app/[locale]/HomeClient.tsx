@@ -318,21 +318,21 @@ export function HomeClient({
                     <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                       <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
                     </svg>
-                    {locale === "en" ? "World-Class Credential" : "اعتماد عالمي"}
+                    {locale === "en" ? "Internationally Certified Coach" : "مدرب معتمد دولياً"}
                   </span>
 
                   <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
                     {locale === "en" ? (
-                      <>Precision Nutrition<br /><span className="text-cyan-400">Certified Coach</span></>
+                      <>More Than A<br /><span className="text-cyan-400">Diet Plan</span></>
                     ) : (
-                      <>مدرب معتمد من<br /><span className="text-cyan-400">Precision Nutrition</span></>
+                      <>أكتر من<br /><span className="text-cyan-400">مجرد نظام غذائي</span></>
                     )}
                   </h2>
 
                   <p className="text-muted leading-relaxed text-[1.05rem] max-w-xl">
                     {locale === "en"
-                      ? "The Precision Nutrition Level 1 certification is the world's most respected nutrition coaching credential — trusted by elite athletes, top coaches, and leading healthcare providers globally."
-                      : "شهادة Precision Nutrition Level 1 هي الاعتماد الأكثر احتراماً في مجال التغذية والتدريب على مستوى العالم — يثق بها كبار الرياضيين والمدربين ومزودي الرعاية الصحية."}
+                      ? "Because of this certification, you're working with an internationally certified nutrition coach — not someone who just hands you a meal list and sends you off. I work on your mindset, rebuild your habits and behavior, and teach you the skills to reach your goal and actually keep it."
+                      : "بفضل الشهادة دي، أنت بتشتغل مع مدرب تغذية معتمد دولياً — مش حد هيديك ليستة أكل ويمشي. أنا بشتغل على طريقة تفكيرك، بعيد بناء عاداتك وسلوكك، وبعلمك المهارات اللي توصلك لهدفك وتحافظ عليه فعلاً."}
                   </p>
                 </div>
               </SlideIn>
@@ -346,10 +346,10 @@ export function HomeClient({
                         <path strokeLinecap="round" strokeLinejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
                       </svg>
                     ),
-                    en_title: "Science-Backed Nutrition",
-                    ar_title: "تغذية مبنية على العلم",
-                    en_desc: "Every plan is grounded in research — not trends, not guesswork.",
-                    ar_desc: "كل خطة مبنية على أبحاث حقيقية — لا موضة ولا تخمين.",
+                    en_title: "Mindset First",
+                    ar_title: "العقلية أولاً",
+                    en_desc: "We shift how you think about food and change — the part every lasting result is actually built on.",
+                    ar_desc: "بنغير طريقة تفكيرك عن الأكل والتغيير — الجزء اللي أي نتيجة دائمة بتتبني عليه.",
                   },
                   {
                     icon: (
@@ -357,10 +357,10 @@ export function HomeClient({
                         <path strokeLinecap="round" strokeLinejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
                       </svg>
                     ),
-                    en_title: "Habit-Based Coaching",
-                    ar_title: "تدريب قائم على العادات",
-                    en_desc: "Sustainable behavior change — built to last a lifetime, not just 12 weeks.",
-                    ar_desc: "تغيير سلوكي مستدام — مصمم يدوم مدى الحياة، مش بس ١٢ أسبوع.",
+                    en_title: "Habits & Behavior",
+                    ar_title: "العادات والسلوك",
+                    en_desc: "Real behavior change, not a 12-week fix — habits rebuilt to last well beyond the plan.",
+                    ar_desc: "تغيير سلوكي حقيقي، مش حل ١٢ أسبوع — عادات بتتبني تدوم أكتر من أي خطة.",
                   },
                   {
                     icon: (
@@ -368,10 +368,10 @@ export function HomeClient({
                         <path strokeLinecap="round" strokeLinejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
                       </svg>
                     ),
-                    en_title: "Personalized for You",
-                    ar_title: "مخصص ليك شخصياً",
-                    en_desc: "Body composition, metabolism, and goal analysis built around you alone.",
-                    ar_desc: "تحليل تركيبة الجسم والتمثيل الغذائي والأهداف، بُني حولك أنت وحدك.",
+                    en_title: "Not Just a Diet Plan",
+                    ar_title: "مش مجرد نظام غذائي",
+                    en_desc: "No generic meal list. Coaching built around how you actually eat, live, and change.",
+                    ar_desc: "مفيش ليستة أكل جاهزة. تدريب مبني على طريقة أكلك وحياتك وتغييرك الحقيقي.",
                   },
                   {
                     icon: (
@@ -379,10 +379,10 @@ export function HomeClient({
                         <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
                       </svg>
                     ),
-                    en_title: "No Crash Diets",
-                    ar_title: "بدون حميات قسرية",
-                    en_desc: "Real results without deprivation — fueled by smart, enjoyable eating.",
-                    ar_desc: "نتائج حقيقية من غير حرمان — مدعومة بأكل ذكي ومستمتع.",
+                    en_title: "Skills That Stick",
+                    ar_title: "مهارات بتفضل معاك",
+                    en_desc: "You'll learn the skills to achieve your goal — and the tools to maintain it for good.",
+                    ar_desc: "هتتعلم المهارات اللي توصلك لهدفك — والأدوات اللي تحافظ عليه للأبد.",
                   },
                 ].map((benefit) => (
                   <StaggerItem key={benefit.en_title}>
