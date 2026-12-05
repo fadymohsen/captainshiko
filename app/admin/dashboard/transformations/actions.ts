@@ -72,6 +72,7 @@ export async function saveTransformation(formData: FormData) {
   const resultAr = formData.get('resultAr') as string;
   const durationEn = formData.get('durationEn') as string;
   const durationAr = formData.get('durationAr') as string;
+  const weightLostKg = parseFloat(formData.get('weightLostKg') as string) || null;
   const imageFile = formData.get('image') as File | null;
 
   try {
@@ -98,7 +99,7 @@ export async function saveTransformation(formData: FormData) {
     if (id) {
        await prisma.transformation.update({
          where: { id },
-         data: { nameEn, nameAr, age, resultEn, resultAr, durationEn, durationAr, imagePath }
+         data: { nameEn, nameAr, age, resultEn, resultAr, durationEn, durationAr, weightLostKg, imagePath }
        });
     } else {
        const lastItem = await prisma.transformation.findFirst({
@@ -107,7 +108,7 @@ export async function saveTransformation(formData: FormData) {
        const nextOrder = lastItem ? lastItem.order + 1 : 0;
 
        await prisma.transformation.create({
-         data: { nameEn, nameAr, age, resultEn, resultAr, durationEn, durationAr, imagePath, order: nextOrder }
+         data: { nameEn, nameAr, age, resultEn, resultAr, durationEn, durationAr, weightLostKg, imagePath, order: nextOrder }
        });
     }
 

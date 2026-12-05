@@ -111,18 +111,19 @@ model Purchase {
 }
 
 model Transformation {
-  id          String   @id @default(cuid())
-  nameEn      String
-  nameAr      String
-  age         Int?
-  resultEn    String
-  resultAr    String
-  durationEn  String?
-  durationAr  String?
-  imagePath   String
-  order       Int      @default(0)
-  createdAt   DateTime @default(now())
-  updatedAt   DateTime @updatedAt
+  id            String   @id @default(cuid())
+  nameEn        String
+  nameAr        String
+  age           Int?
+  resultEn      String
+  resultAr      String
+  durationEn    String?
+  durationAr    String?
+  weightLostKg  Float?
+  imagePath     String
+  order         Int      @default(0)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
 }
 
 model Review {

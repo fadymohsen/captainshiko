@@ -101,9 +101,15 @@ export function TransformationForm({ transformation }: { transformation: any }) 
 
       {/* Common Details */}
       <div className="bg-white/5 border border-white/10 rounded-[2rem] p-8">
-        <div className="max-w-xs space-y-2">
+        <div className="grid grid-cols-2 gap-6 max-w-sm">
+          <div className="space-y-2">
             <label className="text-[10px] font-black uppercase tracking-widest text-muted ml-1">Student Age (Optional)</label>
             <input type="number" name="age" defaultValue={transformation?.age} className="w-full bg-background border border-white/10 rounded-2xl px-5 py-4 focus:outline-none focus:border-accent" placeholder="e.g. 28" />
+          </div>
+          <div className="space-y-2">
+            <label className="text-[10px] font-black uppercase tracking-widest text-muted ml-1">Weight Lost (kg) — Optional</label>
+            <input type="number" step="0.1" name="weightLostKg" defaultValue={transformation?.weightLostKg ?? ''} className="w-full bg-background border border-white/10 rounded-2xl px-5 py-4 focus:outline-none focus:border-accent" placeholder="e.g. 12.5" />
+          </div>
         </div>
       </div>
 

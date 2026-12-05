@@ -79,12 +79,30 @@ export function TransformationsClient({ dbTransformations }: { dbTransformations
                        </div>
                     </div>
 
+                    {/* kg Lost Badge */}
+                    {item.weightLostKg && (
+                      <div className="absolute top-4 right-4 z-20">
+                        <div className="bg-accent text-white px-3 py-1.5 rounded-xl text-center shadow-lg shadow-accent/40">
+                          <span className="text-lg font-black leading-none">-{item.weightLostKg}</span>
+                          <span className="text-[10px] font-black block leading-none opacity-80">KG</span>
+                        </div>
+                      </div>
+                    )}
+
                     {/* Result Overlay on Hover */}
                     <div className="absolute inset-x-4 bottom-4 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500 z-20">
                       <div className="bg-accent/90 backdrop-blur-xl p-6 rounded-2xl shadow-2xl">
+                        {item.weightLostKg && (
+                          <p className="text-2xl font-black text-white mb-2">-{item.weightLostKg} kg</p>
+                        )}
                         <p className="text-sm font-bold text-white leading-relaxed italic">
                           "{locale === 'ar' ? (item.resultAr || item.result) : (item.resultEn || item.result)}"
                         </p>
+                        {(item.durationEn || item.durationAr) && (
+                          <p className="text-xs text-white/70 font-bold mt-2 uppercase tracking-widest">
+                            {locale === 'ar' ? (item.durationAr || item.durationEn) : (item.durationEn || item.durationAr)}
+                          </p>
+                        )}
                       </div>
                     </div>
 
