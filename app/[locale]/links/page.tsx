@@ -17,7 +17,7 @@ const links = [
   {
     label: "Start Your Transformation",
     sublabel: "View all coaching plans",
-    href: "/ar/plans",
+    href: "/en/plans",
     internal: true,
     icon: (
       <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
@@ -196,7 +196,7 @@ export default function LinksPage() {
         {/* Footer */}
         <div className="flex flex-col items-center gap-3">
           <Link
-            href="/ar"
+            href="/en"
             className="text-xs text-muted hover:text-accent-light transition-colors font-bold uppercase tracking-widest"
           >
             coachmohamedroshdy.com
